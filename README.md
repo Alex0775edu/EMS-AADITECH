@@ -307,3 +307,14 @@ from ems.wsgi import application
 - Consistent design tokens for primary, secondary, accent, background, surface, border, and status colors
 - Improved module-level UX for dashboard, students, teachers, attendance, reports, notifications, settings, payments, and results
 - Modernized auth experience for login, registration, and password recovery
+
+---
+
+## Author
+
+**Aditya Kumar** — Computer Science student and founder of SkillSum Innovations.
+
+- GitHub: [@Alex0775edu](https://github.com/Alex0775edu)
+- LinkedIn: [aditya-kumar-cse](https://www.linkedin.com/in/aditya-kumar-cse/)
+- Email: aaditya0775@gmail.com
+- Website: [skillsum.in](https://skillsum.in)
